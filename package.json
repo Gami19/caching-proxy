@@ -1,0 +1,30 @@
+{
+  "name": "caching-proxy",
+  "version": "1.0.0",
+  "description": "[Caching Proxy](https://roadmap.sh/projects/caching-server)",
+  "main": "./dist/index.js",
+  "bin": {
+    "caching-proxy": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gami19/caching-proxy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Gami19/caching-proxy/issues"
+  },
+  "homepage": "https://github.com/Gami19/caching-proxy#readme",
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
